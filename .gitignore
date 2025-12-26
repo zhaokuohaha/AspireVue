@@ -1,0 +1,5 @@
+﻿bin
+obj
+AspireVue.Api/Logs
+AspireVue.Web/dist
+node_modules

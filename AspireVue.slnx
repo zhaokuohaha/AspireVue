@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="AspireVue.Api/AspireVue.Api.csproj" />
+  <Project Path="AspireVue.AppHost/AspireVue.AppHost.csproj" />
+  <Project Path="AspireVue.Application/AspireVue.Application.csproj" />
+  <Project Path="AspireVue.Domain/AspireVue.Domain.csproj" />
+  <Project Path="AspireVue.Infrastructure/AspireVue.Infrastructure.csproj" />
+  <Project Path="AspireVue.ServiceDefaults/AspireVue.ServiceDefaults.csproj" />
+  <Project Path="AspireVue.Tests/AspireVue.Tests.csproj" />
+</Solution>
